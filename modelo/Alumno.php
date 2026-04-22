@@ -1,7 +1,6 @@
 <?php
 
 namespace modelo;
-
 class Alumno
 {
  private $nombre;

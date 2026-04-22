@@ -1,23 +1,23 @@
 <?php
-
 namespace modelo;
-
+include_once "Persona.php";
 
 class Profesor extends Persona
 {
     private $idProfesor;
     private $sueldo;
     private $asignatura;
-
+    private static $idContador=0;
     /**
-     * @param $idProfesor
      * @param $sueldo
      * @param $asignatura
+     * @param $nombre
+     * @param $apellido
      */
-    public function __construct($idProfesor, $sueldo, $asignatura,$nombre,$apellido)
+    public function __construct($sueldo, $asignatura,$nombre,$apellido)
     {
         parent::__contruct($nombre,$apellido);
-        $this->idProfesor = $idProfesor;
+        $this->idProfesor = ++self::$idContador;
         $this->sueldo = $sueldo;
         $this->asignatura = $asignatura;
     }
