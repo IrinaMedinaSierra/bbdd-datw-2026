@@ -17,6 +17,8 @@ class Profesor extends Persona
     public function __construct($sueldo, $asignatura,$nombre,$apellido)
     {
         parent::__contruct($nombre,$apellido);
+        $this->nombre = $nombre;
+        $this->apellido = $apellido;
         $this->idProfesor = ++self::$idContador;
         $this->sueldo = $sueldo;
         $this->asignatura = $asignatura;
